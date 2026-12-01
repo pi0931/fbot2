@@ -1,0 +1,6 @@
+{
+  "name": "F-BOT — CUTE & FIGHT Character Studio",
+  "description": "F-BOT 오리지널 캐릭터 3인(CT.01, RB.02, AG.03)의 브랜딩 쇼케이스, 턴테이블, 상호작용 및 커스텀 스튜디오",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
